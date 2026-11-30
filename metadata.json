@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSahayak",
+  "description": "Mobile-first shop management assistant for small shopkeepers with English and Telugu voice commands, sales, stock, and pending payments tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

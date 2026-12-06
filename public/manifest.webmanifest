@@ -1,0 +1,23 @@
+{
+  "name": "VoiceSahayak — Voice Shop Assistant",
+  "short_name": "VoiceSahayak",
+  "description": "Manage shop sales, stock and pending payments using Telugu and English voice commands.",
+  "start_url": "/VoiceSahayak-AI/",
+  "scope": "/VoiceSahayak-AI/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7FAF9",
+  "theme_color": "#0D6E52",
+  "icons": [
+    {
+      "src": "/VoiceSahayak-AI/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/VoiceSahayak-AI/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
